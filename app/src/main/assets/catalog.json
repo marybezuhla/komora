@@ -90,6 +90,16 @@
       "minVersion": "0.4.0",
       "name": { "uk": "Ширяй", "en": "Shyriai" },
       "summary": { "uk": "Офлайн-тренажер пілотування дронів і наземних роботів.", "en": "Offline trainer for piloting drones and ground robots." }
+    },
+    {
+      "packageName": "ua.osnova",
+      "badge": "#013A77",
+      "repo": "marybezuhla/osnova",
+      "assetPrefix": "osnova",
+      "certSha256": "6f495246349817b960bf8214ac4ab3831935cabe6ec381b799d760d94085224a",
+      "minVersion": "1.0.2",
+      "name": { "uk": "Основа", "en": "Osnova" },
+      "summary": { "uk": "Конституція України українською й англійською, без інтернету.", "en": "The Constitution of Ukraine in Ukrainian and English, offline." }
     }
   ]
 }
