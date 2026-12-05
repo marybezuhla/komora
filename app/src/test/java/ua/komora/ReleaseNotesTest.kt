@@ -44,9 +44,9 @@ class ReleaseNotesTest {
 
     @Test
     fun keepsTheLanguageShown() {
-        val both = "Світлина 0.6.1: приватна галерея\n• Нове\n\n---\n\nSvitlyna 0.6.1: a private gallery\n• New"
-        assertEquals("Світлина 0.6.1: приватна галерея\n• Нове", ReleaseNotes.forLanguage(both, "uk"))
-        assertEquals("Svitlyna 0.6.1: a private gallery\n• New", ReleaseNotes.forLanguage(both, "en"))
+        val both = "Основа 1.0.3: Конституція України\n• Нове\n\n---\n\nOsnova 1.0.3: the Constitution of Ukraine\n• New"
+        assertEquals("Основа 1.0.3: Конституція України\n• Нове", ReleaseNotes.forLanguage(both, "uk"))
+        assertEquals("Osnova 1.0.3: the Constitution of Ukraine\n• New", ReleaseNotes.forLanguage(both, "en"))
         assertEquals("Лише одна мова", ReleaseNotes.forLanguage("Лише одна мова", "en"))
     }
 }

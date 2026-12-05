@@ -70,9 +70,7 @@ private val APP_ICONS = mapOf(
     "ua.mandat" to R.drawable.app_icon_mandat,
     "ua.sprotyv" to R.drawable.app_icon_sprotyv,
     "ua.pysanka" to R.drawable.app_icon_pysanka,
-    "ua.svitlyna" to R.drawable.app_icon_svitlyna,
     "ua.hramota" to R.drawable.app_icon_hramota,
-    "ua.surma" to R.drawable.app_icon_surma,
     "ua.shyriai" to R.drawable.app_icon_shyriai,
     "ua.osnova" to R.drawable.app_icon_osnova,
 )
