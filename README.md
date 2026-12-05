@@ -1,17 +1,8 @@
-<img src=".github/repo_icon.png" width="96" alt="">
-
 # Комора · Komora
 
 Проста, відкрита й безпечна добірка застосунків для Android. Комора встановлює й оновлює вільні застосунки просто з їхніх репозиторіїв на GitHub. Українською та англійською. Безкоштовно, без реклами, акаунтів і стеження. Потрібен Android 12 або новіший та інтернет.
 
 > Відгуки й помилки: «Повідомити про помилку» в Коморі або [Issues](../../issues).
-
-<p>
-<img src="fastlane/metadata/android/uk/images/phoneScreenshots/01_home.png" width="200" alt="Список застосунків">
-<img src="fastlane/metadata/android/uk/images/phoneScreenshots/03_details.png" width="200" alt="Подробиці застосунку">
-<img src="fastlane/metadata/android/uk/images/phoneScreenshots/06_starry_night.png" width="200" alt="Тема Зоряна ніч">
-<img src="fastlane/metadata/android/uk/images/phoneScreenshots/07_themes.png" width="200" alt="Вибір теми">
-</p>
 
 ## Особливості
 
