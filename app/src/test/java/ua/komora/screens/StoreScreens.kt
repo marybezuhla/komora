@@ -94,7 +94,7 @@ class StoreScreens {
         row("ua.komora", "1.0.0", "1.0.0", 3),
         row("ua.sprotyv", "1.1.2", "1.1.2", 13),
         row("ua.pysanka", null, "0.24.0", 106),
-        row("ua.svitlyna", null, "0.6.1", 57),
+        row("ua.osnova", null, "1.0.2", 29),
     )
 
     private val key = "64eaf973ec74aa88ab62a6b32b9552cc8713042385fa3d749f66698bcdb25c60"

@@ -52,16 +52,6 @@
       "summary": { "uk": "Приватна клавіатура без інтернету.", "en": "Private keyboard with no internet." }
     },
     {
-      "packageName": "ua.svitlyna",
-      "badge": "#2F6B6B",
-      "repo": "marybezuhla/svitlyna",
-      "assetPrefix": "svitlyna",
-      "certSha256": "53027b1a87085eb9e40a74820ff2aa067dd3350a0e3010a8f6c559e04a628630",
-      "minVersion": "0.6.0",
-      "name": { "uk": "Світлина", "en": "Svitlyna" },
-      "summary": { "uk": "Приватна офлайн-галерея з локальним ШІ.", "en": "Private offline gallery with on-device AI." }
-    },
-    {
       "packageName": "ua.hramota",
       "badge": "#0C3A6B",
       "repo": "marybezuhla/hramota",
@@ -72,16 +62,6 @@
       "summary": { "uk": "Приватний офлайн-офіс: документи, таблиці, PDF.", "en": "Private offline office: documents, sheets, PDF." }
     },
     {
-      "packageName": "ua.surma",
-      "badge": "#98022B",
-      "repo": "marybezuhla/surma",
-      "assetPrefix": "surma",
-      "certSha256": "32108e17719507cfa7fd0a7865b877aae0960f3329053f765ea8521a4b028843",
-      "minVersion": "0.2.0",
-      "name": { "uk": "Сурма", "en": "Surma" },
-      "summary": { "uk": "Додаткові сповіщення про повітряну тривогу; сирену не замінює.", "en": "Extra air-raid alerts; not a replacement for sirens." }
-    },
-    {
       "packageName": "ua.shyriai",
       "badge": "#432E5C",
       "repo": "marybezuhla/shyriai",
@@ -90,6 +70,16 @@
       "minVersion": "0.4.0",
       "name": { "uk": "Ширяй", "en": "Shyriai" },
       "summary": { "uk": "Офлайн-тренажер пілотування дронів і наземних роботів.", "en": "Offline trainer for piloting drones and ground robots." }
+    },
+    {
+      "packageName": "ua.osnova",
+      "badge": "#013A77",
+      "repo": "marybezuhla/osnova",
+      "assetPrefix": "osnova",
+      "certSha256": "6f495246349817b960bf8214ac4ab3831935cabe6ec381b799d760d94085224a",
+      "minVersion": "1.0.2",
+      "name": { "uk": "Основа", "en": "Osnova" },
+      "summary": { "uk": "Конституція України українською й англійською, без інтернету.", "en": "The Constitution of Ukraine in Ukrainian and English, offline." }
     }
   ]
 }

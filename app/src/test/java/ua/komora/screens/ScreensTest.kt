@@ -77,7 +77,7 @@ class ScreensTest {
                 phase = Phase.Downloading(12L * 1024 * 1024, 31L * 1024 * 1024)),
             AppRow(by.getValue("ua.sprotyv"), latest = release("sprotyv", "1.0.4", 9)),
             AppRow(by.getValue("ua.pysanka"), installedVersion = "2.1.0", foreignKey = true, latest = release("pysanka", "2.1.0", 120)),
-            AppRow(by.getValue("ua.svitlyna"), problem = Problem.Network),
+            AppRow(by.getValue("ua.osnova"), problem = Problem.Network),
         )
     }
 
@@ -208,7 +208,7 @@ class ScreensTest {
             AppRow(by.getValue("ua.mandat"), installedVersion = "0.1.80", latest = release("mandat", "0.1.90", 31)),
             AppRow(by.getValue("ua.sprotyv"), installedVersion = "1.0.4", latest = release("sprotyv", "1.0.4", 9)),
             AppRow(by.getValue("ua.pysanka"), latest = release("pysanka", "2.1.0", 120)),
-            AppRow(by.getValue("ua.svitlyna"), latest = release("svitlyna", "0.6.1", 54)),
+            AppRow(by.getValue("ua.osnova"), latest = release("osnova", "1.0.2", 29)),
         )
         list("20-calm-two-updates", Theme.SYSTEM, rows = calm)
     }
