@@ -2,6 +2,8 @@
 # version.txt must be major.minor.patch. For a push to main (a release), it must also be new and
 # higher than the latest release, and its tag must not exist yet. Stops before any approval.
 # Any answer from GitHub other than "not found" stops it too: unsure means no release.
+# With "build" as the 4th argument (the build job), a version whose release is already out is not an
+# error: that push only builds and tests, and the release job is skipped (no approval asked).
 set -euo pipefail
 EVENT="$1"; REF="$2"; REPO="$3"
 V="$(tr -d '[:space:]' < version.txt)"
@@ -27,6 +29,10 @@ ask() {
 # Assigned first: a failed answer then stops the script (set -e), which a test inside "if" would not
 TAG="$(ask "repos/$REPO/git/ref/tags/v$V" '.ref')"
 if [ -n "$TAG" ]; then
+  if [ "${4:-}" = build ] && [ -n "$(ask "repos/$REPO/releases/tags/v$V" '.tag_name')" ]; then
+    echo "::notice::v$V is already released: this push only builds and tests. Raise version.txt to release."
+    echo "released=true" >> "$GITHUB_OUTPUT"; exit 0
+  fi
   echo "::error::v$V already exists; raise version.txt first."; exit 1
 fi
 LATEST="$(ask "repos/$REPO/releases/latest" '.tag_name // empty')"
