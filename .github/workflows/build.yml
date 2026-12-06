@@ -77,6 +77,7 @@ jobs:
     timeout-minutes: 40
     # The release job checks the APK it signs against this; another job cannot change a job's output
     outputs:
+      released: ${{ steps.version.outputs.released }}
       apk_sha256: ${{ steps.sum.outputs.sha256 }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
@@ -84,12 +85,13 @@ jobs:
           persist-credentials: false
 
       - name: Check version
+        id: version
         env:
           GH_TOKEN: ${{ github.token }}
           EVENT: ${{ github.event_name }}
           REF: ${{ github.ref }}
           REPO: ${{ github.repository }}
-        run: bash .github/check-version.sh "$EVENT" "$REF" "$REPO"
+        run: bash .github/check-version.sh "$EVENT" "$REF" "$REPO" build
 
       - name: Check the Gradle version and checksum
         run: |
@@ -203,7 +205,7 @@ jobs:
   # no Gradle or other third-party build code: just the Android SDK's own zipalign and apksigner.
   release:
     needs: build
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.released != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: release
