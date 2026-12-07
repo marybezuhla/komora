@@ -1,1 +1,0 @@
-Komora 1.0.8. The collection now has Osnova: the Constitution of Ukraine in Ukrainian and English, offline. Requires Android 12 or newer.
