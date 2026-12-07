@@ -1,1 +1,0 @@
-Komora 1.0.7. Requires Android 12 or newer.
